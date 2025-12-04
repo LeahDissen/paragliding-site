@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XP contact</title>
+    <link rel="icon" href="../pictures/titlelogo.PNG">
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="../css/tzor.css">
+</head>
+
+<body>
+    <header>
+        <img src="../pictures/logo.png" class="logo">
+        <nav class="topnav">
+            <a href="../html/home1.html"> דף הבית</a>
+            <a href="../html/about.html"> אודות</a>
+            <a href="../html/galery.html"> גלריה</a>
+            <a href="../html/question.html"> שאלות ותגובות</a>
+            <a href="../html/tzor.html" id="tzor"> צור קשר</a>
+            
+        </nav>
+    </header>
+    <main>
+
+        <img src="../pictures/s2.jpg" class="img">
+        <form class="form" action="accepted.html">
+            <h2>לחויה בלתי נשכחת הרשמו עוד היום:</h2>
+            <label for="fname">שם פרטי:</label>
+            <input type="text" id="fname" placeholder="הכנס שם פרטי" required>
+          
+            <label for="lname">שם משפחה:</label>
+            <input type="text" id="lname" placeholder="הכנס שם משפחה">
+            <br>
+            <label for="tel">טלפון:</label>
+            <input type="tel" id="tel" placeholder="הזן מס' טלפון" maxlength="10" required>
+            <br>
+            <label for="email">כתובת מייל:</label>
+            <input type="email" id="email" placeholder="הכנס כתובת מייל">
+            <br>
+            <details>
+                <label for="num">מספר החברים המשתתפים:</label>
+                <input type="number" id="number" value="5" min="1" step="2">
+                <br>
+                <label for=""> בחרו בצבע המצנח הרצוי:</label>
+
+                <input type="color">
+                <br>
+                <label for="">היום בו תרצו להגיע:</label>
+                <br>
+                <label for="">ראשון</label>
+                <input type="radio" name="day" value="sanday">
+                <label for="">שני</label>
+                <input type="radio" name="day" value="manday">
+                <label for="">שלישי</label>
+                <input type="radio" name="day" value="sanday">
+                <label for="">רביעי</label>
+                <input type="radio" name="day" value="sanday" checked>
+                <label for="">חמישי</label>
+                <input type="radio" name="day" value="sanday">
+                <br>
+                <label for="">השעה הנוחה לכם:</label>
+                <select name="hour" id="hour">
+                    <option value="9">06:00</option>
+                    <option value="10">07:00</option>
+                    <option value="10:30">08:00</option>
+                    <option value="11">09:00</option>
+                    <option value="11:30">10:00</option>
+                    <option value="12">11:00</option>
+                    <option value="12:30">12:00</option>
+                    <option value="13" selected>13:00</option>
+                    <option value="13:30">14:00</option>
+                    <option value="14">15:00</option>
+                    <option value="14:30">16:00</option>
+                    <option value="15">17:00</option>
+                    <option value="15:30">18:00</option>
+                    <option value="16">19:00</option>
+                    <option value="17:30">20:00</option>
+                </select>
+            </details >
+            <label for="form">הערות:</label>
+            <textarea name="" id="form" cols="20" rows="3" title="כתוב הערות/הארות ואנו נשתדל להענות בהקדם"></textarea>
+            <br>
+            <input type="reset" value="ניקוי" id="reset">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            <input type="submit" value="שליחה" id="submit">
+
+        </form>
+    </main>
+    <footer class="footer">
+        <div class="up">
+            <div class="up1">
+                <img src="../pictures/clock1.png" class="clock"><br>
+                <span class="f1">+700 <br></span>
+                שעות טיסה
+            </div>
+            <div class="up2">
+                <img src="../pictures/team1.png" class="team1"><br>
+                <span class="f1">75 <br></span>
+                אנשי צוות
+            </div>
+            <div class="up3">
+                <img src="../pictures/team2.png" class="team2"><br>
+                <span class="f1">1468 <br></span>
+                לקוחות מרוצים
+            </div>
+            <div class="up4">
+                <img src="../pictures/paraglider3.png" class="parag"><br>
+                <span class="f1">+50 <br></span>
+                מצנחים
+            </div>
+        </div>
+
+        <div class="dwon">
+            <a href="../html/face.html"><img src="../pictures/facebook.png"></a>
+            <a href="../html/face.html"><img src="../pictures/instagram.png"></a>
+            <a href="../html/face.html"><img src="../pictures/pinterest.png"></a>
+            <a href="../html/face.html"><img src="../pictures/telegram.png"></a>
+            <a href="../html/face.html"><img src="../pictures/twitter.png"></a>
+            <p class="Powered">.Powered by Leah D. & Efrat B</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>

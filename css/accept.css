@@ -1,0 +1,22 @@
+body{
+    direction: rtl;
+    background-image: url(../pictures/m8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Bauhaus 93';
+}
+
+.accepted{
+    /* background-color:rgb(96, 197, 236); */
+    width: 70%;
+    top:20%;
+    left: 17%;
+    opacity: 0.7;
+    position: absolute;
+    text-align: center;
+    color: rgb(15, 1, 1);
+    padding-top: 5%;
+    padding-bottom: 5%;
+    font-size:80px ;
+    font-weight: 400;
+}

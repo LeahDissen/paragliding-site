@@ -1,0 +1,120 @@
+body {
+    direction: rtl;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0px;
+}
+
+nav {
+    background-color:rgb(0, 0, 0);
+    top: 0px;
+    height: 10%;
+    width: 100%;
+    position: fixed;
+    opacity: 0.7;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas: "בית אודות גלריה קשר שאלות . . . . . . . . . . . . . .";
+    overflow: hidden;
+    z-index: 3
+}
+
+nav>a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    float: right;
+    height: 80px;
+    top :20px;
+    padding: 23px 16px;
+}
+
+nav a:hover {
+    background-color: rgb(118, 152, 179);
+    color: black;
+}
+
+.logo {
+    z-index: 4;
+    width: 200px;
+    height:100px;
+    top: 0;
+    left: 1%;
+    position: fixed;
+}
+
+.footer {
+    background-color: rgb(20, 30, 39);
+}
+
+.up {
+    display: flex;
+    width: 75%;
+    height: 20vh;
+    margin: auto;
+}
+
+.clock,
+.team1,
+.team2
+ {
+    width: 13%;
+}
+
+.parag{
+    width: 15%;
+}
+
+.f1 {
+    font-size: 200%;
+}
+
+.up2,
+.up3 {
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+    text-align: center;
+    margin: auto;
+    color: white;
+    flex: 1;
+}
+
+.up1 {
+    border-left: 1px solid white;
+    text-align: center;
+    margin: auto;
+    color: white;
+    flex: 1;
+}
+
+.up4 {
+    border-right: 1px solid white;
+    text-align: center;
+    margin: auto;
+    color: white;
+    flex: 1;
+}
+
+.dwon {
+    text-align: center;
+    margin-top: 1%;
+    text-decoration-line: none;
+}
+
+.dwon img {
+    width: 2%;
+}
+
+.dwon img:hover{
+    opacity: 0.5;
+}
+
+.Powered {
+    color: white;
+    padding-top: 0.5%;
+    padding-bottom: 1.5%;
+    text-align: center;
+    margin: 0;
+}
+
